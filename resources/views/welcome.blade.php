@@ -50,5 +50,7 @@
         ])
     </div>
 </body>
-
+<footer class="text-center text-gray-500 mt-8 py-4">
+	Desplegado por Daniel Alfonso Seguí Pons
+</footer>
 </html>
